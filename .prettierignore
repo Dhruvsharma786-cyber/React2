@@ -1,4 +1,4 @@
-# Build directories
+cd# Build directories
 build/*
 dist/*
 public/*
